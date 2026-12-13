@@ -16,8 +16,6 @@ export default function Home() {
   const [active, setActive] = useState("restaurant");
   const [brand, setBrand] = useState("Your Brand");
   const [accent, setAccent] = useState("#c46b42");
-  const [designTemplate, setDesignTemplate] = useState("basic");
-  const [showFullTemplate, setShowFullTemplate] = useState(false);
   const [activeShowcase, setActiveShowcase] = useState(0);
   const [zoomedShowcase, setZoomedShowcase] = useState<number | null>(null);
   const item = useMemo(() => industries.find(x => x.id === active) ?? industries[0], [active]);
